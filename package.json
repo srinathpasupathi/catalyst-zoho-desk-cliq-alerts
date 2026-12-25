@@ -1,0 +1,10 @@
+{
+  "name": "catalyst-zoho-desk-cliq-alerts",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/desk_webhook && npm ci --prefix functions/desk_alerts",
+    "test": "node --test test/*.test.js"
+  }
+}

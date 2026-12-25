@@ -1,0 +1,21 @@
+{
+  "deployment": {
+    "name": "desk_alerts",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "CLIQ_API_URL": "https://cliq.zoho.com",
+      "CLIQ_CHANNEL": "replace-me",
+      "CLIQ_WEBHOOK_TOKEN": "replace-me",
+      "DESK_WEB_HOST": "desk.zoho.com",
+      "ALERTS_FROM": "2026-12-25T00:00:00Z",
+      "FIRST_ANSWER_MINUTES": "60,240",
+      "DUE_MINUTES": "60,0",
+      "TIME_ZONE": "Europe/Berlin",
+      "BUSINESS_HOURS": "Mon-Fri 09:00-17:30",
+      "HOLIDAYS": "2026-12-25,2026-12-26,2027-01-01",
+      "DEPARTMENT_IDS": "all"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

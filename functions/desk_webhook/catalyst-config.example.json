@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "desk_webhook",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "DESK_ORG_ID": "replace-me",
+      "DESK_WEBHOOK_ID": "replace-me",
+      "DESK_KEYS_URL": "https://desk.zoho.com/.well-known/jwks.json"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

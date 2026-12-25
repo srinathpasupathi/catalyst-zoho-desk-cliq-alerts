@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["desk_webhook", "desk_alerts"],
+    "ignore": []
+  }
+}
