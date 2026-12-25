@@ -112,7 +112,7 @@ You need a Catalyst project, a Zoho Desk edition with [webhooks](https://desk.zo
 
 2. In Zoho Cliq, choose a channel and note its unique name. Create a [webhook token](https://www.zoho.com/cliq/help/platform/webhook-tokens.html) under Bots & Tools. It belongs to the user who creates it, so use an account that stays, and add that user to the channel.
 
-3. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+3. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```sh
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni

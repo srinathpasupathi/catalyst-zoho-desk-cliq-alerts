@@ -22,7 +22,7 @@ Alerts in Zoho Cliq for waiting Zoho Desk tickets, on Catalyst by Zoho. Two Node
 - Always pass the app to the service class, so calls run with the scope you chose.
 - A conditional UPDATE is not a lock; use an insert into a unique column.
 - The SDK can send a write again after a connection error, so `DUPLICATE_VALUE` can be about your own row. Read the row and compare `run_id`.
-- Rows come back as `{ TableName: {...} }`. Numbers are strings. By default, a SELECT returns at most 300 rows by default. `LIMIT` counts from 1. ROWID order is not the order of arrival.
+- Rows come back as `{ TableName: {...} }`. Numbers are strings. By default, a SELECT returns at most 300 rows. `LIMIT` counts from 1. ROWID order is not the order of arrival.
 - Desk: a GET without a token when the webhook is created, 5 seconds for an answer, order kept only within one module and only without failed events. `eventTime` is a string in milliseconds.
 - Cliq: 200 or 204 means posted.
 
